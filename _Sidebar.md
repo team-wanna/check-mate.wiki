@@ -5,3 +5,8 @@
     <li>🤝API 명세서</li>
     <li>🛢️ERD</li>
   </ul>
+<h1>🎲Conventions</h1>
+  <ul>
+    <li>🐱Git Convention</li>
+    <li>⌨️Code Convention</li>
+  </ul>
