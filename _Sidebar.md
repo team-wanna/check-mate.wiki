@@ -7,6 +7,6 @@
   </ul>
 <h1>🎲Conventions</h1>
   <ul>
-    <li>🐱Git Convention</li>
+    <li><a href="https://github.com/team-wanna/check-mate/wiki/Git-Convention">🐱Git Convention</a></li>
     <li>⌨️Code Convention</li>
   </ul>
